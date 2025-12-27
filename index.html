@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expense Tracker That Shames You</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>💰 Expense Tracker That Shames You</h1>
+            <p class="subtitle">Track your spending and get roasted in the process</p>
+        </header>
+
+        <div class="budget-section">
+            <div class="budget-display">
+                <h2>Monthly Budget</h2>
+                <input type="number" id="monthlyBudget" placeholder="Set your budget" value="0">
+                <button id="setBudgetBtn">Set Budget</button>
+            </div>
+            <div class="summary">
+                <div class="summary-item">
+                    <span class="label">Total Spent:</span>
+                    <span class="amount spent" id="totalSpent">$0.00</span>
+                </div>
+                <div class="summary-item">
+                    <span class="label">Remaining:</span>
+                    <span class="amount" id="remaining">$0.00</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="add-expense-section">
+            <h2>Add Expense</h2>
+            <form id="expenseForm">
+                <div class="form-group">
+                    <label for="expenseName">What did you buy?</label>
+                    <input type="text" id="expenseName" placeholder="e.g., Coffee, Rent, Groceries" required>
+                </div>
+                <div class="form-group">
+                    <label for="expenseAmount">How much?</label>
+                    <input type="number" id="expenseAmount" placeholder="0.00" step="0.01" min="0" required>
+                </div>
+                <div class="form-group">
+                    <label for="expenseCategory">Category</label>
+                    <select id="expenseCategory" required>
+                        <option value="food">Food & Drinks</option>
+                        <option value="rent">Rent & Bills</option>
+                        <option value="shopping">Shopping</option>
+                        <option value="entertainment">Entertainment</option>
+                        <option value="transport">Transport</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn-primary">Add Expense (Get Shamed)</button>
+            </form>
+        </div>
+
+        <div class="expenses-section">
+            <h2>Your Spending History</h2>
+            <div id="expensesList" class="expenses-list">
+                <p class="empty-state">No expenses yet. Add one to get started (and shamed)!</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
